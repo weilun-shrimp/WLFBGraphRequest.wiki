@@ -1,4 +1,4 @@
-### Pakage Name : WLFBGraphRquest
+### Pakage Name : WLFBGraphRequest
 ### Author : Wei-Lun Hsu
 ## Develop core concept:
 <p>For those who get started use or learnning fb graph api php developer,
